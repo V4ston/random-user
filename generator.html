@@ -30,6 +30,7 @@
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="generator.html">Generator</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
                     <li class="nav-item"><a class="nav-link" href="list.html">User List</a></li>
                     <li class="nav-item"><a class="nav-link" href="photos.html">User Photos</a></li>
                     <li class="nav-item"><a class="nav-link" href="copyright.html">Copyright</a></li>
@@ -40,11 +41,10 @@
 
     <main class="container py-4">
 
-        <div>
+         <div>
             <div>
                 <h1 class="text-center">Random User Generator</h1>
-                <p class="text-center">Piattaforma per generare profili utente casuali tramite API e visualizzarne i
-                    dati anagrafici e le fotografie in un'unica panoramica o nelle sezioni dedicate.</p>
+                <p class="text-center">Piattaforma per generare in modo più mirato profili utente casuali tramite API.</p>
             </div>
 
             <div id="user-generator-custom" class="mx-auto m-4 p-4">
@@ -72,44 +72,6 @@
 
                 <div class="d-flex justify-content-center pt-3">
                     <button id="btnGeneraUtenti" type="button">Genera Utenti</button>
-                </div>
-            </div>
-        </div> <br>
-        
-        <div>
-            <div>
-                <h1 class="text-center">Random User Profile</h1>
-                <p class="text-center">Visualizza il profilo degli utenti, scopri i loro dati anagrafici e dai un
-                    occhiata alle loro fotografie.</p>
-            </div>
-
-            <div id="user-card-custom" class="mx-auto m-4 text-center">
-                <div>
-                    <img id="user-photo" class="p-3" alt="UserPhoto">
-                    <div id="userInfo">
-                        <p id="userSubtitle" class="text-secondary mb-1"></p>
-                        <h3 id="userText"></h3>
-                    </div>
-                </div>
-
-                <div class="d-flex justify-content-center pt-1 pb-2 gap-2">
-                    <div class="sprite-icon user active" data-type="user" data-text="Name" data-value="Hi, My name is">
-                    </div>
-                    <div class="sprite-icon email" data-type="email" data-text="Email" data-value="My email address is">
-                    </div>
-                    <div class="sprite-icon calendar" data-type="calendar" data-text="Date" data-value="My birthday is">
-                    </div>
-                    <div class="sprite-icon map" data-type="map" data-text="Nation" data-value="My nation is"></div>
-                    <div class="sprite-icon phone" data-type="phone" data-text="Number" data-value="My phone number is">
-                    </div>
-                    <div class="sprite-icon lock" data-type="lock" data-text="Password" data-value="My password is">
-                    </div>
-                </div>
-
-                <div class="p-4">
-                    <button type="button" id="btnPrevUser" class="mx-3">&lt;</button>
-                    <span id="userCounter">1/1</span>
-                    <button type="button" id="btnNextUser" class="mx-3">&gt;</button>
                 </div>
             </div>
         </div> <br>

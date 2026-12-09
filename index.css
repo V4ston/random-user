@@ -37,12 +37,15 @@ body {
     color: var(--green-classic);
 }
 
-#mailto, #info {
+#mailto,
+#info,
+a {
     color: var(--grey-light-muted);
     text-decoration: none;
 }
 
-#mailto:hover, #info:hover {
+#mailto:hover,
+#info:hover {
     color: var(--green-classic);
 }
 
@@ -64,14 +67,9 @@ body {
     display: flex;
 }
 
-/* Generator */
+/* Profile */
 
-#user-card-custom {
-    max-width: 640px;
-    background-color: var(--black-muted);
-    border: 1px solid var(--green-yellowed);
-}
-
+#user-card-custom,
 #user-generator-custom {
     max-width: 640px;
     background-color: var(--black-muted);
@@ -153,6 +151,8 @@ body {
     color: var(--grey-light);
 }
 
+/* Generator */
+
 #userCountSlider {
     accent-color: var(--green-yellowed);
 }
@@ -164,16 +164,14 @@ body {
     color: var(--white-pure);
 }
 
-.listbox-custom:focus {
-    outline: none;
-    border: 1px solid var(--green-yellowed);
-}
-
 .listbox-custom:hover {
     border: 1px solid var(--green-classic);
 }
 
-/* List */
+.listbox-custom:focus {
+    outline: none;
+    border: 1px solid var(--green-yellowed);
+}
 
 #btnGeneraUtenti,
 #btnMostraListaUtenti {
@@ -187,12 +185,14 @@ body {
     color: var(--white-pure);
 }
 
-#btnGeneraUtenti:hover, 
-#btnGeneraListaUtenti:hover, 
+#btnGeneraUtenti:hover,
+#btnGeneraListaUtenti:hover,
 #btnPrevUser:hover,
 #btnNextUser:hover {
     border: 2px solid var(--green-classic);
 }
+
+/* List */
 
 th {
     width: 200px;
@@ -211,4 +211,26 @@ th {
 .table tbody td {
     background-color: var(--black-muted);
     color: var(--white-pure);
+}
+
+/* Photos */
+
+.container-photos-custom {
+    max-width: 840px;
+    margin: 0 auto;
+    background-color: var(--black-muted);
+    border: 1px solid var(--green-yellowed);
+}
+
+.photo-custom {
+    border: 4px solid var(--green-yellowed);
+}
+
+/* Copyright */
+
+.copyright-custom {
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: var(--black-muted);
+    border: 1px solid var(--green-yellowed);
 }

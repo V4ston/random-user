@@ -30,6 +30,7 @@
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="generator.html">Generator</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
                     <li class="nav-item"><a class="nav-link" href="list.html">User List</a></li>
                     <li class="nav-item"><a class="nav-link" href="photos.html">User Photos</a></li>
                     <li class="nav-item"><a class="nav-link" href="copyright.html">Copyright</a></li>
@@ -42,17 +43,16 @@
         <div>
             <div>
                 <h1 class="text-center">Random User List</h1>
-                <p class="text-center">Genera gli utenti se non è ancora stato fatto e visualizza l'elenco</p>
+                <p class="text-center">Visualizza l'elenco degli utenti generati precentemente!</p>
             </div>
 
             <div class="d-flex justify-content-center pt-1 pb-2">
                 <button id="btnMostraListaUtenti" type="button">Mostra Lista Utenti</button>
             </div>
 
-            <div class="table-responsive">
+            <div id="tableContainer" class="table-responsive d-none">
 
-                <table class="table table-hover table-striped align-middle mt-3 w-auto mx-auto">
-
+                <table class="table table-hover table-striped align-middle mt-3 mb-4 w-auto mx-auto">
                     <thead>
                         <tr>
                             <th>Name</th>
