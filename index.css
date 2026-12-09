@@ -1,0 +1,214 @@
+/* Variabili Colore */
+:root {
+    --black-dark: #090909;
+    --black-muted: #212121;
+    --grey-muted: #646363;
+    --grey-light-muted: #838383;
+    --grey-light: #d9d9d9;
+
+    --white-pure: #fefefe;
+
+    --green-yellowed: #83ba43;
+    --green-classic: #22aa55;
+}
+
+/* Configurazione Base */
+
+body {
+    background-color: var(--black-dark);
+    color: var(--white-pure);
+}
+
+.navbar-custom {
+    background-color: var(--black-muted);
+    border-bottom: 2px solid var(--grey-muted);
+}
+
+.navbar-custom .nav-link:focus,
+.navbar-custom .nav-link {
+    color: var(--white-pure);
+}
+
+.navbar-custom .nav-link.active {
+    color: var(--green-yellowed);
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--green-classic);
+}
+
+#mailto, #info {
+    color: var(--grey-light-muted);
+    text-decoration: none;
+}
+
+#mailto:hover, #info:hover {
+    color: var(--green-classic);
+}
+
+.footer-custom {
+    background-color: var(--black-muted);
+    border-top: 2px solid var(--grey-muted);
+    color: var(--white-pure);
+}
+
+/* Alert */
+
+.alert-custom {
+    display: none;
+    background-color: var(--green-classic);
+    color: var(--white-pure);
+}
+
+.alert-custom.show {
+    display: flex;
+}
+
+/* Generator */
+
+#user-card-custom {
+    max-width: 640px;
+    background-color: var(--black-muted);
+    border: 1px solid var(--green-yellowed);
+}
+
+#user-generator-custom {
+    max-width: 640px;
+    background-color: var(--black-muted);
+    border: 1px solid var(--green-yellowed);
+}
+
+.sprite-icon {
+    width: 40px;
+    height: 48px;
+    cursor: pointer;
+    background-image: url('Imgs/card_icons.png');
+    background-repeat: no-repeat;
+    background-size: 360px 96px;
+    transition: background-position 0.35s ease;
+}
+
+.sprite-icon.user {
+    background-position: 0px -48px;
+}
+
+.sprite-icon.email {
+    background-position: -64px -48px;
+}
+
+.sprite-icon.calendar {
+    background-position: -128px -48px;
+}
+
+.sprite-icon.map {
+    background-position: -192px -48px;
+}
+
+.sprite-icon.phone {
+    background-position: -256px -48px;
+}
+
+.sprite-icon.lock {
+    background-position: -320px -48px;
+}
+
+.sprite-icon.user:hover,
+.sprite-icon.user.active {
+    background-position: 0px 0px;
+}
+
+.sprite-icon.email:hover,
+.sprite-icon.email.active {
+    background-position: -64px 0px;
+}
+
+.sprite-icon.calendar:hover,
+.sprite-icon.calendar.active {
+    background-position: -128px 0px;
+}
+
+.sprite-icon.map:hover,
+.sprite-icon.map.active {
+    background-position: -192px 0px;
+}
+
+.sprite-icon.phone:hover,
+.sprite-icon.phone.active {
+    background-position: -256px 0px;
+}
+
+.sprite-icon.lock:hover,
+.sprite-icon.lock.active {
+    background-position: -320px 0px;
+}
+
+#btnPrevUser,
+#btnNextUser {
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    background-color: var(--black-muted);
+    border: 2px solid var(--green-yellowed);
+    color: var(--grey-light);
+}
+
+#userCountSlider {
+    accent-color: var(--green-yellowed);
+}
+
+.listbox-custom {
+    width: 164px;
+    background-color: var(--black-muted);
+    border: 1px solid var(--green-yellowed);
+    color: var(--white-pure);
+}
+
+.listbox-custom:focus {
+    outline: none;
+    border: 1px solid var(--green-yellowed);
+}
+
+.listbox-custom:hover {
+    border: 1px solid var(--green-classic);
+}
+
+/* List */
+
+#btnGeneraUtenti,
+#btnMostraListaUtenti {
+    margin: 0 auto;
+    padding: 10px 30px;
+    font-weight: bold;
+    cursor: pointer;
+
+    background-color: var(--black-muted);
+    border: 2px solid var(--green-yellowed);
+    color: var(--white-pure);
+}
+
+#btnGeneraUtenti:hover, 
+#btnGeneraListaUtenti:hover, 
+#btnPrevUser:hover,
+#btnNextUser:hover {
+    border: 2px solid var(--green-classic);
+}
+
+th {
+    width: 200px;
+}
+
+.table thead th {
+    background-color: var(--black-muted);
+    border: 2px solid var(--green-yellowed);
+    color: var(--white-pure);
+}
+
+.table tbody {
+    border: 1px solid var(--green-yellowed);
+}
+
+.table tbody td {
+    background-color: var(--black-muted);
+    color: var(--white-pure);
+}
